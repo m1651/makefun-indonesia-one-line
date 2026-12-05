@@ -6,12 +6,12 @@
 
 ## What it does
 
-This entry writes a single 200-character line to `/output/entry.txt`:
+This entry writes a single 181-character line to `/output/entry.txt`:
 one morning in Indonesia, from sunrise over Bromo's glowing ash sea to
-rendang still steaming in a Padang warung — concrete, sensory, and ending
-on the urge to come back before you've even left. It promotes the country
-through a place you can stand in and food you can taste, rather than a
-stack of travel adjectives.
+rendang steaming in a Padang warung and a sea warm enough to swim in all
+afternoon — and the country named outright, one flight away. It promotes
+Indonesia through places you can stand in and food you can taste, rather
+than a stack of travel adjectives.
 
 ## How to run
 
